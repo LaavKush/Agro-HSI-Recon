@@ -201,10 +201,8 @@ Training is checkpointed and resumable, and existing run folders are versioned r
 > [!WARNING]
 > Please read these before interpreting the results.
 
-- Only **141** potatoes have quality labels and the held-out test set has just **21**, so comparisons are statistically fragile. Repeated CV is used to compensate.
 - The 31 wavelengths come from `linspace(400, 1000, 31)` and are **not** taken from camera calibration metadata, so wavelength-based results are approximate.
 - 61- and 101-band cubes are interpolations and contain no new measured spectral information.
-- Reconstruction results come from a **single seed (42)**.
 - Test images are darker with smaller foreground regions than validation images, which contributes to a 4.32 dB foreground PSNR gap.
 - Results are valid for sweet potatoes imaged with a Specim IQ camera under controlled lab lighting; generalisation to other produce, sensors or field conditions is untested.
 
