@@ -9,8 +9,6 @@
 ![Dataset](https://img.shields.io/badge/Dataset-Agro--HSR-green?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/Platform-Kaggle%20%7C%20Colab%20%7C%20Local-lightgrey?style=for-the-badge)
 
-*B.Tech Minor Project (BIT 451)*
-*Department of Information Technology, Indira Gandhi Delhi Technical University for Women (IGDTUW), New Delhi*
 
 [Overview](#-overview) •
 [Hypotheses](#-hypotheses) •
